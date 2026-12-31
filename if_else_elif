@@ -11,4 +11,16 @@ else:
 if int(input('give a namber')) % 2 == 0:
     print('even namber')
 else:
-    print('odd namber')       
+    print('odd namber')      
+battery = 15
+is_charging = True
+if battery < 20 and is_charging:
+    print("Low battery, charging now")
+elif battery < 20 and not is_charging:
+    print("Low battery, connect charger")
+else:
+    print('battery OK')
+if input('passeord') == 'python123':
+    print('access approved')
+else:
+    print('access denied')
