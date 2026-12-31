@@ -1,0 +1,14 @@
+age = input('how nany years you old?')
+if int(age) >= 18:
+    print('can enter')
+else:
+    print('cannot enter') 
+temperature = 38.2 
+if temperature > 37.5:
+    print('high tenperature')
+else:
+    print('mormal temperature')           
+if int(input('give a namber')) % 2 == 0:
+    print('even namber')
+else:
+    print('odd namber')       
