@@ -24,3 +24,20 @@ if input('passeord') == 'python123':
     print('access approved')
 else:
     print('access denied')
+score = 72
+if score >= 90:
+    print('excellent')
+elif score >= 75:
+    print('good')
+elif score >= 60:
+    print('pass')
+else:
+    print('fail')    
+fuel = 40
+distance = 30
+if fuel - distance >= 10:
+    print("Enough fuel with reserve")
+elif faul > distance:
+    print("Enough fuel, low reserve")
+else:
+    print('not enough fuel')    
