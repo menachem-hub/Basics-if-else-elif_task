@@ -40,4 +40,19 @@ if fuel - distance >= 10:
 elif faul > distance:
     print("Enough fuel, low reserve")
 else:
-    print('not enough fuel')    
+    print('not enough fuel')   
+username = input('who are you?')
+if username == '':
+    print('guest user')
+else:
+    print(f'hello {username}')
+hour = 21
+if hour < 0 or hour > 23:
+    print("Invalid hour")
+elif hour < 12:
+    print('morning')
+elif hour < 18:
+    print('afternoon')
+else:    
+    print ('evening')
+    
